@@ -27,8 +27,11 @@ class Command(BaseCommand):
         # Récupérer les factures non payées avec les relations nécessaires
         factures = Facture.objects.exclude(statut='payee').select_related('beneficiaire').order_by('date_echeance')
 
+        titre = 'Suivi des factures impayées'
+
         # Préparer les données pour le template
         context = {
+            'titre': titre,
             'factures': factures,
             'total': sum(f.mnt_net_apayer for f in factures if f.mnt_net_apayer)
         }
