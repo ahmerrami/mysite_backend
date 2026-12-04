@@ -5,7 +5,7 @@ from core.models import AuditModel
 from core.choices import TYPE_MODE_PAIEMENT
 from fournisseurs.models import CompteTresorerie
 from datetime import timedelta
-from dateutil.relativedelta import relativedelta
+#from dateutil.relativedelta import relativedelta
 from calendar import monthrange
 
 class Client(AuditModel):
@@ -52,7 +52,7 @@ class Contrat(AuditModel):
         related_name='contrats_encaissement'
     )
     montant_ht = models.DecimalField(
-        max_digits=12, 
+        max_digits=12,
         decimal_places=2,
         verbose_name="Montant HT",
     )
@@ -64,8 +64,8 @@ class Contrat(AuditModel):
         validators=[MinValueValidator(0), MaxValueValidator(25)]
     )
     taux_ras_tva = models.DecimalField(
-        max_digits=5, 
-        decimal_places=2, 
+        max_digits=5,
+        decimal_places=2,
         default=75,
         verbose_name="Taux de RAS TVA par defaut",
     )
@@ -99,7 +99,7 @@ class Contrat(AuditModel):
 
     # Date d'accord du CA si client partie liée
     date_accord_ca = models.DateField(
-        null=True, 
+        null=True,
         blank=True,
         verbose_name="Date de l'accord du CA"
     )
@@ -171,22 +171,22 @@ class Facture(AuditModel):
     def _calculate_echeance(date_de_depart, delai_paiement):
         """
         Calcule la date d'échéance basée sur un délai de paiement.
-        
+
         Formats supportés:
         - "15J" : ajoute 15 jours
         - "30JFDM" : ajoute 30 jours et va au dernier jour du mois
         - etc.
-        
+
         Args:
             date_de_depart (date): La date de référence
             delai_paiement (str): Le délai (ex: "30J", "30JFDM", "90JFDM")
-            
+
         Returns:
             date: La date d'échéance calculée
         """
         if not delai_paiement or not date_de_depart:
             return None
-            
+
         if delai_paiement.endswith('JFDM'):
             # Fin de mois : ajouter N jours, puis aller au dernier jour du mois
             jours = int(delai_paiement.replace('JFDM', ''))
@@ -198,7 +198,7 @@ class Facture(AuditModel):
             # Jours simples
             jours = int(delai_paiement.replace('J', ''))
             return date_de_depart + timedelta(days=jours)
-        
+
         return None
 
     @property
@@ -207,7 +207,7 @@ class Facture(AuditModel):
         Calcule l'échéance contractuelle basée sur :
         - date_realisation si elle est saisie, sinon date_emission
         - le délai de paiement du contrat parent
-        
+
         Returns:
             date: La date d'échéance contractuelle calculée
         """
@@ -247,11 +247,11 @@ class Facture(AuditModel):
     @property
     def net_a_payer(self):
         return sum(l.net_a_payer for l in self.lignes.all())
-    
+
     @property
     def fact_payee(self):
         return self.paiement and self.paiement.est_solde
-    
+
     def __str__(self):
         return f"Facture {self.numero} - Contrat: {self.contrat}"
 

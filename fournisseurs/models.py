@@ -46,6 +46,15 @@ class Beneficiaire(AuditModel):
         blank=True,
         null=True
     )
+    email = models.EmailField(
+        max_length=254,
+        verbose_name="Adresse email",
+        help_text="Adresse email du bénéficiaire",
+        unique=True,
+        blank=True,
+        null=True,
+        error_messages={'unique': _("Cette adresse email est déjà utilisée.")}
+    )
     registre_commerce = models.CharField(
         max_length=20,
         verbose_name="Registre du commerce",

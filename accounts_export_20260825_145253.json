@@ -1,0 +1,213 @@
+{
+  "version": "1.0",
+  "export_date": "2026-08-25T14:52:53.096396",
+  "app_label": "accounts",
+  "models": {
+    "MyUser": [
+      {
+        "pk": 5,
+        "fields": {
+          "id": 5,
+          "password": "pbkdf2_sha256$600000$Cs3kqRYroibvmtno2NBDxL$tW/LZ2L1n8h8jw6m7AYFG3GEGbXFPCjqdvras6BLUq4=",
+          "last_login": "2026-08-24T11:59:39.751902+00:00",
+          "is_superuser": true,
+          "first_name": "ahmed",
+          "last_name": "errami",
+          "email": "ahmederrami@gmail.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2024-05-12T04:47:14+00:00",
+          "is_verified": true,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 7,
+        "fields": {
+          "id": 7,
+          "password": "pbkdf2_sha256$600000$BAzJNrPLWSQbNxP2qfaymy$RuNZzKULxU4xH5yCHFjIS5yJzDwi5L0ataFYiJxTxOQ=",
+          "last_login": "2026-08-19T14:38:03.749947+00:00",
+          "is_superuser": false,
+          "first_name": "Chaimae",
+          "last_name": "LAABAD",
+          "email": "c.laabad@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2024-12-21T23:50:33+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 8,
+        "fields": {
+          "id": 8,
+          "password": "pbkdf2_sha256$600000$F8J9P2Zw4XBHtLwvxkheOx$Txx4hf4zo88bzwTfilPpjOpD2kx1cHwOrG+BUz/vJCQ=",
+          "last_login": "2026-08-24T13:15:33.344463+00:00",
+          "is_superuser": false,
+          "first_name": "Doha",
+          "last_name": "Nait Cheikh",
+          "email": "d.naitcheikh@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-03-19T09:25:14+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 9,
+        "fields": {
+          "id": 9,
+          "password": "pbkdf2_sha256$600000$IsH93hKFMru1N5x5dVB4Iw$D3vKoIXHpuAIG7kNW7QWxh7MX6K0z49I4wmeJrCFJ1A=",
+          "last_login": "2026-08-19T14:12:10.416925+00:00",
+          "is_superuser": false,
+          "first_name": "mustapha",
+          "last_name": "choukri",
+          "email": "m.choukri@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-03-21T10:18:00+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 15,
+        "fields": {
+          "id": 15,
+          "password": "pbkdf2_sha256$600000$RlTbCStQBPBtk8KaVhFOis$G1GmhA52Q6q8a/KFHuonnhe3pDdkMCso8sDT/ZHrQR8=",
+          "last_login": "2026-07-31T10:45:40.801036+00:00",
+          "is_superuser": false,
+          "first_name": "Mohammed",
+          "last_name": "Lakhmili",
+          "email": "m.lakhmili@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-04-03T09:44:13+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 25,
+        "fields": {
+          "id": 25,
+          "password": "pbkdf2_sha256$600000$YNud4T6lSADZffcyu0liDu$sSskY9TBo84A3HK5UCdKKaVXramvXxhzHBXfL6DH7ZI=",
+          "last_login": "2026-07-23T14:11:31.102002+00:00",
+          "is_superuser": false,
+          "first_name": "Ahmed",
+          "last_name": "ERRAMI",
+          "email": "a.errami@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-05-28T10:02:57+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 26,
+        "fields": {
+          "id": 26,
+          "password": "pbkdf2_sha256$600000$jr4tTYU0QpouRMwdnDZCPJ$Jkj7XBX38ky9Ccg8SIHt88dGIx1657Y+lwClN93bTYo=",
+          "last_login": "2026-08-10T14:13:07.717275+00:00",
+          "is_superuser": false,
+          "first_name": "Fz",
+          "last_name": "Rhanimi",
+          "email": "ranimizahra90@gmail.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-05-28T12:28:48+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 29,
+        "fields": {
+          "id": 29,
+          "password": "pbkdf2_sha256$600000$kI6rB8HMNrIYQn2DjRmw33$ZHty7k/k5EYZUWqBFdmGJrD7xX6VHydewIoV5gZT/Hg=",
+          "last_login": "2026-08-24T13:38:39.043369+00:00",
+          "is_superuser": false,
+          "first_name": "Yassine",
+          "last_name": "Achats",
+          "email": "raillaniyassine10@gmail.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-08-04T09:15:17+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 30,
+        "fields": {
+          "id": 30,
+          "password": "pbkdf2_sha256$600000$qAEwf5DOxyMj1fa9qzmZAJ$vE7Cb8YbiMI8TKhOcRswLunKISDwJU9bGyL4L1Jwv/k=",
+          "last_login": "2026-06-19T15:03:30.744537+00:00",
+          "is_superuser": false,
+          "first_name": "Ahmed",
+          "last_name": "Aneddam",
+          "email": "a.anaddam@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2025-10-14T15:11:43+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 33,
+        "fields": {
+          "id": 33,
+          "password": "pbkdf2_sha256$600000$BiVOevsw7GmG4N6kBbmKge$Y4FXTyG01fXAqWtggOxvp5fa6e9ulW+3qCllHyRKKjM=",
+          "last_login": "2026-07-07T09:58:56+00:00",
+          "is_superuser": false,
+          "first_name": "ayoub",
+          "last_name": "haroch",
+          "email": "a.ayoubharoch@gmail.com",
+          "is_staff": false,
+          "is_active": false,
+          "date_joined": "2026-04-01T12:32:24+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 34,
+        "fields": {
+          "id": 34,
+          "password": "pbkdf2_sha256$600000$BnbvD1gmD6GMLT1WOZObKl$rIp8wTtgQPSh9i4PQl6B3l4s7D/H7nBEjCmYlv9wMUo=",
+          "last_login": "2026-07-21T08:57:57.570555+00:00",
+          "is_superuser": false,
+          "first_name": "Fahd",
+          "last_name": "Fahd",
+          "email": "stages.st@hotmail.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2026-05-18T08:21:19+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      },
+      {
+        "pk": 35,
+        "fields": {
+          "id": 35,
+          "password": "pbkdf2_sha256$600000$vEGALgDtvRHsCkkn2U6dGE$qEONHxQbTdXAe+JDSmkM6b2uGqnycL9cm+qSQ1LfI0g=",
+          "last_login": "2026-07-29T15:46:15.635893+00:00",
+          "is_superuser": false,
+          "first_name": "Jaouad",
+          "last_name": "Laaroussi",
+          "email": "m.laaroussi@supratourstravel.com",
+          "is_staff": true,
+          "is_active": true,
+          "date_joined": "2026-07-08T16:08:35+00:00",
+          "is_verified": false,
+          "date_of_birth": null
+        }
+      }
+    ]
+  }
+}
