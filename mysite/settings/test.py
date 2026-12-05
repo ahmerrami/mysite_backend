@@ -17,7 +17,7 @@ DATABASES = {
 # Variables obligatoires pour les tests (sinon elles sont requises depuis l'env)
 SOCIETE = 'Test Company'
 ALLOWED_HOSTS = ['*']
-CORS_ALLOWED_ORIGINS = ['*']
+CORS_ALLOWED_ORIGINS = ['http://testserver']
 BLOCKED_IPS = []
 
 # Authentification simplifiée pour les tests
@@ -50,10 +50,6 @@ EMAIL_HOST_USER = 'test@example.com'
 EMAIL_HOST_PASSWORD = ''
 EMAIL_USE_TLS = False
 EMAIL_USE_SSL = False
-AUTHEMAIL_EMAIL_FROM = 'test@example.com'
-AUTHEMAIL_EMAIL_SUBJECT_PREFIX = '[Test] '
-AUTHEMAIL_EMAIL_VERIFICATION_URL = '/api/accounts/email/verify/'
-AUTHEMAIL_PASSWORD_RESET_URL = '/accounts/password/reset/confirm/'
 
 # Logging minimal pour les tests
 LOGGING = {

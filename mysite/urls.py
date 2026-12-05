@@ -9,8 +9,7 @@ from fournisseurs.admin.facture_admin import fournisseur_admin
 urlpatterns = [
 	# URLs API et applications (doivent être avant l'admin à la racine)
 	
-	# API endpoints désactivées pour sécurité (non utilisées par le frontend)
-	# path('api/accounts/', include('authemail.urls')),
+	# Authentification : authemail supprimé ; reset de mot de passe dans accounts/urls.py
 	
 	# API endpoints actifs (utilisés par mysite_frontend)
 	path('api/stages/', include('stages.urls')),

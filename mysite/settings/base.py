@@ -45,7 +45,6 @@ INSTALLED_APPS = [
     'django.contrib.humanize',
     'rest_framework',
     'rest_framework.authtoken',
-    'authemail',
     'corsheaders',
 	'accounts',
     'core',
@@ -136,8 +135,6 @@ TIME_ZONE = 'UTC'
 
 USE_I18N = True
 
-USE_L10N = True
-
 USE_TZ = True
 
 
@@ -166,11 +163,3 @@ EMAIL_USE_SSL = False
 # Configuration pour la réinitialisation de mot de passe
 LOGIN_URL = '/accounts/login/'
 LOGIN_REDIRECT_URL = '/admin/'
-
-# URLs pour les templates d'email
-AUTHEMAIL_EMAIL_VERIFICATION_URL = config('AUTHEMAIL_EMAIL_VERIFICATION_URL', default='/api/accounts/email/verify/')
-AUTHEMAIL_PASSWORD_RESET_URL = config('AUTHEMAIL_PASSWORD_RESET_URL', default='/accounts/password/reset/confirm/')
-
-# Optionnel : personnaliser les templates d'email
-AUTHEMAIL_EMAIL_FROM = config('AUTHEMAIL_EMAIL_HOST_USER')
-AUTHEMAIL_EMAIL_SUBJECT_PREFIX = config('AUTHEMAIL_EMAIL_SUBJECT_PREFIX', default='[' + config('SOCIETE') + '] ')

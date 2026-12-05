@@ -1,20 +1,24 @@
+# Core Django (LTS 5.2 — support étendu jusqu'en avril 2028)
+Django==5.2.20
+
 # Authentication
-django-rest-authemail==2.1.7
+# Note : `django-rest-authemail` a été retiré. Le modèle utilisateur
+# (accounts.MyUser) est désormais autonome dans accounts/models.py, avec des
+# champs identiques : les comptes existants restent valables sans modification.
 
 # Backup System
 django-dbbackup==5.0.1
 django-storages[sftp]==1.14.6
 
-# Core Django
-Django==4.2.16
-
 # Database
-mysqlclient==2.2.4
+mysqlclient==2.3.2
 
-# Django Extensions
-django-cors-headers==4.6.0
-django-import-export==4.3.5
-djangorestframework==3.15.2
+# Django Extensions / API
+django-cors-headers==4.9.0
+django-extensions==4.1
+django-import-export==4.4.6
+diff-match-patch==20241021
+djangorestframework==3.18.3
 tablib[xlsx,ods]==3.7.0
 
 # Optionnels / Utilitaires supplémentaires
@@ -23,7 +27,6 @@ invoke==3.0.3
 odfpy==1.4.1
 openpyxl==3.1.5
 PyYAML==6.0.1
-python-ipware==3.0.0
 sqlparse==0.5.5
 
 # PDF Generation
